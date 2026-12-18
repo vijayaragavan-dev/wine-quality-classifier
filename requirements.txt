@@ -1,4 +1,7 @@
+<<<<<<< HEAD
 
+=======
+>>>>>>> 4e74839219dc2ea5c9777792e9d9173bc5d02526
 streamlit
 numpy
 pandas
